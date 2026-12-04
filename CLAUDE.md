@@ -38,3 +38,4 @@ Results must stay reproducible against the paper, so keep these unchanged unless
 - Small differences in the third decimal place across XGBoost versions or hardware are expected and are not bugs.
 - The `mutual` column printed by `*_rules_kaggle.py` uses the fraction-based criterion, while the paper judges symmetry from counts (README note). Don't "fix" one to match the other without asking.
 - When adding an analysis, follow the existing pattern: a standalone script in `code/`, its log saved to `results/`, and a row added to the README table.
+- If a task would benefit from a plugin or MCP server that isn't enabled (for example Jupyter MCP for notebook work), say which one and why before continuing. Don't install or enable it without asking.
